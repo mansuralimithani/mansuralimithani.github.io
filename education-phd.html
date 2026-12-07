@@ -84,7 +84,7 @@ footer {
   font-size: 14px;
 }
 
-</style>
+ .hero-top {   display: grid;   grid-template-columns: minmax(0, 1fr) 280px;   gap: 30px;   align-items: center; }  .thesis-photo {   width: 100%;   max-width: 260px;   height: auto;   border-radius: 6px;   box-shadow: 0 4px 12px rgba(0,0,0,0.12); }  @media (max-width: 800px) {   .hero-top {     grid-template-columns: 1fr;   } }  </style>
 
 </head>
 
@@ -93,7 +93,10 @@ footer {
 <a href="index.html">← Back to Homepage</a>
 
 
-<section>
+
+<section class="hero-top">
+
+<div>
 
 <p class="muted">EDUCATIONAL QUALIFICATIONS</p>
 
@@ -113,8 +116,21 @@ style="width:32px;vertical-align:middle;">
 Aarhus, Denmark | 2022–2026
 </p>
 
-</section>
+</div>
 
+<div style="text-align:center;">
+
+<img src="phd-thesis.jpg"
+alt="PhD Thesis Cover"
+class="thesis-photo">
+
+<p class="muted" style="font-size:14px;">
+PhD Thesis
+</p>
+
+</div>
+
+</section>
 
 <section>
 
