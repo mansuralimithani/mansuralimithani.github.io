@@ -127,7 +127,7 @@ footer {
 
 }
 
-/* MANUSCRIPT STATUS */  .manuscript-status {   display: inline-block;   padding: 5px 12px;   border-radius: 6px;   font-size: 13px;   font-weight: 600;   margin-bottom: 10px; }  .status-review {   background: #dce8f5;   color: #285580; }  .status-submitted {   background: #e2eee5;   color: #356950; }  .status-to-submit {   background: #fff0d6;   color: #8a641c; }  .status-preparation {   background: #eeeeee;   color: #64716a; }  </style>
+/* MANUSCRIPT STATUS */  .manuscript-status {   display: inline-block;   padding: 5px 12px;   border-radius: 6px;   font-size: 13px;   font-weight: 600;   margin-bottom: 10px; }  .status-review {   background: #dce8f5;   color: #285580; }  .status-submitted {   background: #e2eee5;   color: #356950; }  .status-to-submit {   background: #fff0d6;   color: #8a641c; }  .status-preparation {   background: #eeeeee;   color: #64716a; }   /* PUBLICATION NAVIGATION */  .publication-nav {   display: flex;   flex-wrap: wrap;   align-items: center;   gap: 10px;   margin: 20px 0; }  .pub-dropdown {   position: relative;   margin: 0; }  .pub-dropdown > summary {   list-style: none;   background: #e5eee7;   color: #356950;   padding: 10px 15px;   border-radius: 6px;   cursor: pointer;   font-weight: normal; }  .pub-dropdown > summary::-webkit-details-marker {   display: none; }  .pub-dropdown > summary::after {   content: " ▾";   font-size: 12px; }  .pub-dropdown[open] > summary::after {   content: " ▴"; }  .pub-dropdown-menu {   position: absolute;   top: 100%;   left: 0;   width: 340px;   max-width: 85vw;   background: white;   border: 1px solid #dce4dc;   border-radius: 8px;   box-shadow: 0 5px 15px rgba(0,0,0,0.10);   z-index: 1000;   padding: 8px 0; }  .pub-dropdown-menu a {   display: block;   padding: 12px 15px;   font-size: 14px;   line-height: 1.5;   color: #356950; }  .pub-dropdown-menu a:hover {   background: #e5eee7;   text-decoration: none; }  .pub-dropdown-menu hr {   border: none;   border-top: 1px solid #dce4dc; }  .publication {   scroll-margin-top: 25px; }  @media (max-width: 600px) {   .pub-dropdown-menu {     position: static;     width: 100%;   }    .publication-nav {     align-items: flex-start;   } }  </style>
 
 </head>
 
@@ -153,19 +153,124 @@ polymer processing, material characterization
 and structure–property relationships.
 </p>
 
-<a class="skill" href="#journal-articles">
-Journal Articles
+
+<!-- PUBLICATION NAVIGATION -->
+
+<div class="publication-nav">
+
+<!-- JOURNAL ARTICLES -->
+
+<details class="pub-dropdown">
+
+<summary>Journal Articles</summary>
+
+<div class="pub-dropdown-menu">
+
+<a href="#article-nucleation">
+Nucleation efficiency of stereocomplex crystallites
 </a>
 
-<a class="skill" href="#manuscripts">
-Manuscripts in Progress
+<a href="#article-co2">
+CO₂ capture with modified rubbers
 </a>
+
+<hr>
+
+<a href="#journal-articles">
+View all journal articles
+</a>
+
+</div>
+
+</details>
+
+
+<!-- MANUSCRIPTS -->
+
+<details class="pub-dropdown">
+
+<summary>Manuscripts in Progress</summary>
+
+<div class="pub-dropdown-menu">
+
+<a href="#manuscript-biodegradation">
+SCPLA biodegradation — Under review
+</a>
+
+<a href="#manuscript-free-volume">
+Free volume and WVTR — Submitted
+</a>
+
+<a href="#manuscript-graphene">
+Plasma-treated graphene — To be submitted
+</a>
+
+<a href="#manuscript-molecular-weight">
+Molecular weight and rheology — In preparation
+</a>
+
+<a href="#manuscript-antisolvent">
+Antisolvent precipitation — Submitted
+</a>
+
+<a href="#manuscript-pet">
+PET bottle reuse — To be submitted
+</a>
+
+<a href="#manuscript-durability">
+SCPLA durability and chemical safety — In preparation
+</a>
+
+<hr>
+
+<a href="#manuscripts">
+View all manuscripts
+</a>
+
+</div>
+
+</details>
+
+
+<!-- CONFERENCE CONTRIBUTIONS -->
+
+<details class="pub-dropdown">
+
+<summary>Conference Contributions</summary>
+
+<div class="pub-dropdown-menu">
+
+<a href="#conference-2024">
+CIRCUL-A-BILITY Conference 2024
+</a>
+
+<a href="#conference-2023">
+Nordic Rheology Conference 2023
+</a>
+
+<hr>
+
+<a href="#conferences">
+View all conference contributions
+</a>
+
+</div>
+
+</details>
+
+
+<!-- GOOGLE SCHOLAR -->
 
 <a class="button"
 href="https://scholar.google.com/citations?user=gq5yxbUAAAAJ&amp;hl=en"
 target="_blank" rel="noopener noreferrer">
 Google Scholar ↗
 </a>
+
+</div>
+
+<!-- END OF PUBLICATION NAVIGATION -->
+
 
 </section>
 
@@ -186,8 +291,7 @@ Research Article | 2026
 </p>
 
 <h3>
-CO₂ capture with post-modified nitrile and
-styrene-butadiene-styrene rubbers
+<div class="publication" id="article-co2"> 
 </h3>
 
 <p>
@@ -247,11 +351,7 @@ Research Article | 2026
 </p>
 
 <h3>
-Understanding nucleation efficiency of
-stereocomplex-crystallites on homochiral
-crystallization in poly(L-lactide)/
-poly(D-lactide) blends: homogenization
-near crystal growth front
+<div class="publication" id="article-nucleation">
 </h3>
 
 <p>
@@ -329,7 +429,7 @@ material properties.
 
 <!-- MANUSCRIPT 1 -->
 
-<div class="publication">
+<div class="publication" id="manuscript-biodegradation">
 
 <p class="publication-type">
 Research Manuscript
@@ -340,9 +440,7 @@ Under Review
 </span>
 
 <h3>
-Polymorphism-driven biodegradation of
-stereocomplex polylactide: crystal degradation
-and three-phase structure evolution
+<div class="publication" id="manuscript-biodegradation">
 </h3>
 
 <p>
@@ -398,10 +496,7 @@ Submitted
 </span>
 
 <h3>
-Elucidating the correlation between
-polymorphism, free volume, and water vapor
-transmission in filler-induced three-phase
-stereocomplex polylactide
+<div class="publication" id="manuscript-free-volume">
 </h3>
 
 <p>
@@ -462,7 +557,7 @@ To Be Submitted
 </span>
 
 <h3>
-Unlocking the role of plasma surface-treated
+<div class="publication" id="manuscript-graphene">
 graphene in crystallization behavior of
 stereocomplex polylactide systems
 </h3>
@@ -516,11 +611,7 @@ In Preparation
 </span>
 
 <h3>
-Understanding the effect of molecular
-weight of poly(L-lactide) and poly(D-lactide)
-on polymorphism in the three-phase structure
-and its correlation with the rheological
-behavior of stereocomplex polylactide
+<div class="publication" id="manuscript-molecular-weight">
 </h3>
 
 <p>
@@ -577,9 +668,7 @@ Submitted
 </span>
 
 <h3>
-Selective antisolvent precipitation for
-extracellular polymeric substances:
-choice through separation
+<div class="publication" id="manuscript-antisolvent">
 </h3>
 
 <p>
@@ -647,9 +736,7 @@ Submitted
 </span>
 
 <h3>
-Reusing polyethylene terephthalate beverage
-bottles: effects of repeated use on polymer
-structure-function and oligomers migration
+<div class="publication" id="manuscript-pet">
 </h3>
 
 <p>
@@ -725,9 +812,7 @@ In Preparation
 </span>
 
 <h3>
-Investigation of bio-based stereocomplex
-polylactide durability and its implications
-for chemical safety under simulated conditions
+<div class="publication" id="manuscript-durability">
 </h3>
 
 <p>
@@ -794,9 +879,7 @@ Poster Presentation | 2024
 </p>
 
 <h3>
-Unlocking the Role of Plasma Surface-Treated
-Graphene in Crystallization Behavior of
-Stereocomplex Poly(lactide) Systems
+<div class="publication" id="manuscript-graphene">
 </h3>
 
 <p>
